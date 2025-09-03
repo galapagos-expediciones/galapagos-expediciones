@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galápagos Expediciones</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fdfdfd;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #00c3ff, #ff6ec7, #ffd700);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 20px;
+      display: block;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background: #444;
+    }
+    .hero {
+      background: url("https://upload.wikimedia.org/wikipedia/commons/5/57/Galapagos_Islands.jpg") no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      margin: 0;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+    .hero p {
+      font-size: 1.2rem;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+    }
+    .section {
+      padding: 50px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #00c3ff;
+    }
+    .tours {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .tour {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .tour img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .tour h3 {
+      margin: 10px;
+      color: #ff6ec7;
+    }
+    .tour p {
+      margin: 0 10px 15px;
+    }
+    .price {
+      font-weight: bold;
+      color: #00c3ff;
+      margin: 0 10px 15px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    footer p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Galápagos Expediciones</h1>
+    <p>Descubre las islas más hermosas del mundo con nosotras 🌊🐢</p>
+  </header>
+
+  <nav>
+    <a href="#tours">Tours</a>
+    <a href="#pagos">Pagos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Explora las maravillas de Galápagos</h2>
+    <p>Tours únicos para vivir una experiencia inolvidable en cada isla</p>
+  </section>
+
+  <section class="section" id="tours">
+    <h2>Nuestros Tours</h2>
+    <div class="tours">
+      <div class="tour">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Bartolome_Island_Galapagos.jpg" alt="Bartolomé">
+        <h3>Tour Bartolomé</h3>
+        <p>El famoso Pinnacle Rock y paisajes volcánicos increíbles.</p>
+        <p class="price">Desde 230 USD</p>
+      </div>
+      <div class="tour">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Galapagos_Bahia.jpg" alt="Bahía">
+        <h3>Tour de Bahía</h3>
+        <p>Visita a Playa de los Perros, Las Grietas y la Lobería.</p>
+        <p class="price">35 USD</p>
+      </div>
+      <div class="tour">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/Isla_Seymour_Galapagos.jpg" alt="Seymour">
+        <h3>Tour Seymour</h3>
+        <p>Aves únicas, fragatas y piqueros de patas azules.</p>
+        <p class="price">210 USD</p>
+      </div>
+      <div class="tour">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Galapagos_Isabela.jpg" alt="Isabela">
+        <h3>Tour Isabela</h3>
+        <p>Playas vírgenes, el Muro de las Lágrimas y paisajes inolvidables.</p>
+        <p class="price">185 USD</p>
+      </div>
+      <div class="tour">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/db/Isla_Santa_Fe_Galapagos.jpg" alt="Santa Fe">
+        <h3>Tour Santa Fe</h3>
+        <p>Playas de ensueño e iguanas terrestres endémicas.</p>
+        <p class="price">140 USD</p>
+      </div>
+      <div class="tour">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/Plaza_Sur_Galapagos.jpg" alt="Plaza Sur">
+        <h3>Tour Plaza Sur</h3>
+        <p>Iguanas terrestres y paisajes coloridos espectaculares.</p>
+        <p class="price">220 USD</p>
+      </div>
+      <div class="tour">
+        <img src="https://images.unsplash.com/photo-1617171040259-5f96365e6a85" alt="Pinzón">
+        <h3>Tour Pinzón</h3>
+        <p>Snorkel con tortugas marinas, tiburones y peces tropicales.</p>
+        <p class="price">100 USD</p>
+      </div>
+      <div class="tour">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/San_Cristobal_Galapagos.jpg" alt="Santa Cruz">
+        <h3>Tour Santa Cruz</h3>
+        <p>Explora los túneles de lava, Tortuga Bay y Las Grietas.</p>
+        <p class="price">175 USD por persona</p>
+      </div>
+      <div class="tour">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/Floreana_Galapagos.jpg" alt="Floreana Punta Cormorant">
+        <h3>Tour Floreana Punta Cormorant</h3>
+        <p>Playas verdes, flamencos y tortugas gigantes.</p>
+        <p class="price">185 USD</p>
+      </div>
+      <div class="tour">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/Floreana_Galapagos.jpg" alt="Floreana">
+        <h3>Tour Floreana</h3>
+        <p>Historia pirata y paisajes únicos de la isla.</p>
+        <p class="price">185 USD</p>
+      </div>
+      <div class="tour">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/El_Chato_Tortoise_Reserve.jpg" alt="Reserva El Chato">
+        <h3>Tour Reserva El Chato</h3>
+        <p>Observa las tortugas gigantes en su hábitat natural.</p>
+        <p class="price">120 USD (1 o 2 personas)</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pagos">
+    <h2>Opciones de Pago</h2>
+    <p>💳 Banco Pichincha - Cuenta: <strong>2100275275</strong> - Titular: Deborah Ordoñez</p>
+    <p>💳 Banco Pacífico - Cuenta: <strong>1048129224</strong> - Titular: Deborah Ordoñez</p>
+  </section>
+
+  <footer id="contacto">
+    <h2>Reservas y Contacto</h2>
+    <p>📍 Ubicación: Galápagos, Santa Cruz – Av. Baltra y Tomás de Berlanga</p>
+    <p>📞 Deborah: +593 980191480</p>
+    <p>📞 Shirley: +593 967735924</p>
+    <p>🌐 Galápagos Expediciones © 2025</p>
+  </footer>
+</body>
+</html>
